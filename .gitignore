@@ -1,0 +1,19 @@
+# Virtual environment Python (jangan di-upload ke GitHub karena ukurannya besar)
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data pribadi lokal (daftar tugas, jadwal, path folder foto & shortcut laptop)
+data/*.json
+data/*.tmp
+!data/.gitkeep
+
+# File sementara sistem & editor
+.DS_Store
+Thumbs.db
+*.log
